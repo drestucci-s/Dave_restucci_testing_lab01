@@ -13,7 +13,7 @@ provider "aws" {
 
 # Security Group
 resource "aws_security_group" "SCCMTest01" {
-  name        = "server-2025-sg"
+  name        = "SCCMTest01-sg"
   description = "Security group for Server 2025"
 
   ingress {
